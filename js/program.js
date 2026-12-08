@@ -1,4 +1,3 @@
-// Загружаем данные о программе и её участниках из data/program.json.
 fetch("./data/program.json")
   .then(response => response.json())
   .then(({ program, people }) => {
