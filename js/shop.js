@@ -1,4 +1,3 @@
-// Загружаем каталог из data/shop.json и строим карточки товаров.
 fetch("./data/shop.json")
   .then(response => response.json())
   .then(data => {
