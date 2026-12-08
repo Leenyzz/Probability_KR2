@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин — Исследование вероятностей</title>
+  <link rel="stylesheet" type="text/css" href="./css/my.css">
+</head>
+
+<body id="top">
+
+  <header>
+    <div class="nav-container">
+      <a href="https://imdvor.ru/blog/drevniy-talisman-kak-chetyryekhlistnyy-klever-stal-simvolom-udachi/" target="_self" class="logo"><img src="./images/6614730699354611.png" alt="Логотип"></a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="./index.html">Главная</a></li>
+        <li class="nav-item"><a href="./form.html">Форма</a></li>
+        <li class="nav-item"><a href="./shop.html" class="active">Магазин</a></li>
+        <li class="nav-item"><a href="./program.html">Я и моя образовательная программа</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <h1>Магазин вероятностей</h1>
+    <p>Предметы для опытов со случайностью. Укажите количество и нажмите «В корзину».</p>
+    <form action="https://www.bing.com/search" id="shopForm" name="shopForm" target="_blank">
+      <input type="hidden" name="q" value="probability_shop">
+      <ul class="products" id="node_for_insert"></ul>
+      <button type="submit">В корзину</button>
+    </form>
+  </main>
+  <a href="#top" id="scroll" title="Наверх">↑</a>
+  <script src="./js/shop.js" defer></script>
+</body>
+
+</html>

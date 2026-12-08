@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Форма — Исследование вероятностей</title>
+  <link rel="stylesheet" type="text/css" href="./css/my.css">
+</head>
+
+<body id="top">
+
+  <header>
+    <div class="nav-container">
+      <a href="https://imdvor.ru/blog/drevniy-talisman-kak-chetyryekhlistnyy-klever-stal-simvolom-udachi/" target="_self" class="logo"><img src="./images/6614730699354611.png" alt="Логотип"></a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="./index.html">Главная</a></li>
+        <li class="nav-item"><a href="./form.html" class="active">Форма</a></li>
+        <li class="nav-item"><a href="./shop.html">Магазин</a></li>
+        <li class="nav-item"><a href="./program.html">Я и моя образовательная программа</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <h1>Еженедельный розыгрыш</h1>
+    <div class="draw-info">
+      <p>Каждую неделю на сайте проходит розыгрыш, в котором случайным образом выбираются 10 победителей.</p>
+    </div>
+    <!-- GET-запрос на Bing в новой вкладке: параметры формы видны в адресной строке -->
+    <form action="https://www.bing.com/search" id="drawForm" name="drawForm" target="_blank">
+      <input type="hidden" name="q" value="probability_draw">
+      <fieldset>
+        <legend>Контактные данные участника</legend>
+
+        <label>Фамилия: <br><input type="text" name="lastname" value="Иванов" required></label><br><br>
+        <label>Имя: <br><input type="text" name="firstname" value="Иван" required></label><br><br>
+        <label>Группа: <br><input type="text" name="group" value="Группа 1" required></label><br><br>
+        <label>Мобильный телефон: <br><input type="tel" name="phone" value="+7 900 000-00-00"></label><br><br>
+        <label>Электронная почта: <br><input type="email" name="email" value="student@example.com"></label><br><br>
+        <label>Количество билетов (1–10): <br><input type="number" name="tickets" value="1" min="1" max="10"></label><br><br>
+
+        <label><strong>Как с вами связаться в случае выигрыша:</strong></label><br>
+        <input type="radio" id="contact_phone" name="contact_method" value="phone">
+        <label for="contact_phone">По телефону</label><br>
+        <input type="radio" id="contact_email" name="contact_method" value="email" checked>
+        <label for="contact_email">По электронной почте</label><br><br>
+
+        <label>Дата отправки: <br><input type="date" name="send_date" id="send_date" value="2026-12-08" readonly></label>
+
+        <label class="consent">
+          <input type="checkbox" name="consent" value="yes" checked>
+          Я согласен(на) на обработку моих персональных данных для участия в розыгрыше
+        </label>
+      </fieldset>
+      <button type="submit">Отправить и участвовать</button>
+    </form>
+  </main>
+  <a href="#top" id="scroll" title="Наверх">↑</a>
+  <script src="./js/form.js"></script>
+</body>
+
+</html>

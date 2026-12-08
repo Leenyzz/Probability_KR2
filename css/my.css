@@ -1,0 +1,78 @@
+/* ===== Стили скопированы из предыдущей работы (zakon.html, probability_analysis.html, controlnaya.html) ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scrollbar-gutter: stable; }
+body { font-family: 'Poppins', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; color: #333; line-height: 1.6; }
+
+header { background-color: #0000ff; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); position: sticky; top: 0; z-index: 1000; }
+.nav-container { max-width: 1700px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+.logo { display: flex; align-items: center; max-height: 45px; text-decoration: none; }
+.logo img { max-height: 40px; width: auto; object-fit: contain; }
+.nav-menu { list-style: none; display: flex; gap: 15px; padding: 0; margin: 0; }
+.nav-item { margin-bottom: 0; }
+.nav-item a { color: rgba(255, 255, 255, 0.85); text-decoration: none; font-weight: 500; padding: 8px 14px; border-radius: 20px; transition: all 0.3s ease; font-size: 12.5px; }
+.nav-item a.active { color: #00f3ff; background-color: transparent; box-shadow: none; text-shadow: 0 0 8px #00f3ff, 0 0 20px #00f3ff; }
+.nav-item a:hover { color: #00f3ff; }
+
+#scroll { position: fixed; bottom: 25px; right: 25px; width: 45px; height: 45px; background-color: #d1d5db; color: #ffffff; text-decoration: none; font-size: 18px; font-weight: bold; display: flex; align-items: center; justify-content: center; border-radius: 50%; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); z-index: 9999; }
+#scroll:hover { background-color: #9ca3af; }
+
+main, .content-box { max-width: 900px; margin: 30px auto; background: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); }
+h1, h2 { color: #2575fc; margin-bottom: 15px; }
+main h1 { font-size: 25px; }
+h3 { color: #1e3a8a; margin: 15px 0 8px; }
+p { color: #666; margin-bottom: 10px; }
+a { color: #2575fc; }
+ol, ul { padding-left: 25px; margin: 10px 0; color: #333; }
+li { margin-bottom: 6px; }
+ul ul { list-style-type: circle; margin-top: 5px; }
+
+/* Навигация по разделам страницы */
+.page-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+.page-nav a { background: #eef2ff; color: #1e3a8a; text-decoration: none; padding: 8px 16px; border-radius: 20px; font-weight: 500; transition: background-color 0.3s ease; }
+.page-nav a:hover { background: #2575fc; color: #ffffff; }
+.to-top { display: inline-block; margin-top: 10px; }
+
+.comment { background: #eef2ff; border-left: 5px solid #2575fc; border-radius: 4px; padding: 15px 20px; text-align: left; margin-top: 10px; }
+.comment p { color: #1e3a8a; margin: 0; }
+
+/* Списки из controlnaya.html */
+.laws { list-style-type: decimal; padding-left: 20px; }
+.laws > li { margin-bottom: 15px; line-height: 1.6; }
+.laws > li > strong, .probsph > li > strong { color: #2575fc; font-size: 1.05rem; }
+.laws p { margin: 5px 0 0 0; font-size: 0.95rem; }
+.probsph { list-style-type: disc; color: #2575fc; padding-left: 20px; margin: 20px 0; }
+.probsph > li { margin-bottom: 15px; line-height: 1.6; }
+.probsph ul { list-style-type: circle; margin-top: 5px; }
+.probsph ul li { color: #333; margin-bottom: 5px; font-size: 0.95rem; }
+.probsph ul li span { color: #666; }
+
+/* Форма (из probability_analysis.html) */
+.draw-info { background-color: #eef2ff; border-left: 5px solid #2575fc; border-radius: 4px; padding: 15px 20px; margin-bottom: 15px; }
+.draw-info p { color: #1e3a8a; margin: 0; }
+fieldset { border: 1px solid #d1d5db; border-radius: 8px; padding: 20px; margin-top: 20px; }
+legend { font-weight: bold; color: #1e3a8a; padding: 0 10px; }
+label { cursor: pointer; }
+input[type="text"], input[type="number"], input[type="date"], input[type="password"], input[type="email"], input[type="tel"], select { padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 4px; margin-top: 4px; width: 100%; max-width: 320px; }
+.consent { display: block; margin-top: 15px; color: #666; font-size: 0.95rem; }
+button { background-color: #2575fc; color: #ffffff; border: none; padding: 10px 20px; font-size: 1rem; border-radius: 6px; cursor: pointer; transition: background-color 0.3s ease; margin-top: 15px; }
+button:hover { background-color: #1e3a8a; }
+
+/* Магазин и участники программы (в той же палитре) */
+.products { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+.product { display: flex; flex-direction: column; border: 1px solid #d1d5db; border-radius: 8px; padding: 12px; margin: 0; }
+.product img { width: 100%; height: 200px; object-fit: contain; border-radius: 6px; }
+.product h3 { margin: 10px 0 4px; }
+.product .price { color: #1e3a8a; font-weight: 500; }
+.product .amount { width: 70px; }
+.people-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 15px; }
+.person { width: 250px; border: 1px solid #d1d5db; border-radius: 8px; padding: 12px; }
+.person img { width: 100%; height: 250px; object-fit: cover; border-radius: 6px; }
+.person .role { font-size: 0.9rem; margin: 10px 0 2px; }
+.person h3 { margin: 0 0 4px; }
+.person a { display: block; word-break: break-word; }
+
+@media (max-width: 800px) {
+  .nav-container { flex-direction: column; gap: 10px; }
+  .nav-menu { flex-wrap: wrap; justify-content: center; }
+  main, .content-box { margin: 20px 12px; padding: 25px 18px; }
+}
