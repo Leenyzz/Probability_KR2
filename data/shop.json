@@ -1,0 +1,11 @@
+[
+  {"id":"1","title":"Игральный кубик","vendor_code":"DICE-01","description":"Честный шестигранный кубик","price":150,"img":"./images/dice.jpg"},
+  {"id":"2","title":"Набор из 5 кубиков","vendor_code":"DICE-05","description":"Для игр и опытов с суммой очков","price":450,"img":"./images/dice_set.jpg"},
+  {"id":"3","title":"Монета-орёл/решка","vendor_code":"COIN-01","description":"Монета для опыта с законом больших чисел","price":100,"img":"./images/coin.jpg"},
+  {"id":"4","title":"Колода карт","vendor_code":"CARD-52","description":"52 карты для задач на комбинаторику","price":300,"img":"./images/cards.jpg"},
+  {"id":"5","title":"Мешок с шарами","vendor_code":"BALL-20","description":"20 цветных шаров для задач на выборку","price":350,"img":"./images/balls.jpg"},
+  {"id":"6","title":"Рулетка","vendor_code":"ROUL-01","description":"Настольная рулетка с 37 секторами","price":1900,"img":"./images/roulette.jpg"},
+  {"id":"7","title":"Лототрон","vendor_code":"LOTO-01","description":"Барабан с шариками для розыгрышей","price":1200,"img":"./images/lotto.jpg"},
+  {"id":"8","title":"Доска Гальтона","vendor_code":"GALT-01","description":"Показывает нормальное распределение","price":2500,"img":"./images/galton.jpg"},
+  {"id":"9","title":"Книга про теорию вероятностей","vendor_code":"BOOK-01","description":"Понятное введение в теорию вероятностей с примерами","price":890,"img":"./images/book.jpg"}
+]
