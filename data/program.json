@@ -14,7 +14,7 @@
       "alt": "Фото студента",
       "note": "Автор сайта",
       "links": [
-        {"title": "Контрольная 1", "url": "leenyzz.github.io/Website_html/"},
+        {"title": "Контрольная 1", "url": "https://leenyzz.github.io/Website_html/"},
         {"title": "Контрольная 2", "url": "https://leenyzz.github.io/Probability_KR2/"}
       ]
     },
